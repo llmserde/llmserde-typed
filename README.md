@@ -2,8 +2,9 @@
 
 **Smallest typed entry points over `llmserde`.**
 
-> **Public source for 0.1.0.** Use the [source setup](CONTRIBUTING.md) while
-> publication to crates.io is pending. See the [family release checklist](https://github.com/llmserde/llmserde/blob/main/docs/LAUNCH.md).
+> **Version 0.1.0.** Check the [release record](https://llmserde.org/launch.html)
+> for crates.io availability or follow the
+> [source setup](https://github.com/llmserde/llmserde-typed/blob/main/CONTRIBUTING.md).
 
 `llmserde-typed` exists for the narrow case where you want the intended
 developer-facing API for turning messy LLM output into Rust values without
