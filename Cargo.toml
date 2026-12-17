@@ -1,0 +1,21 @@
+[workspace]
+
+[package]
+name = "llmserde-typed"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Minimal ergonomic typed parsing API for llmserde"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/llmserde/llmserde-typed"
+documentation = "https://docs.rs/llmserde-typed"
+readme = "README.md"
+keywords = ["llm", "serde", "json", "typed", "extraction"]
+categories = ["encoding", "parser-implementations"]
+
+[features]
+json5 = ["llmserde/json5"]
+
+[dependencies]
+llmserde = { path = "../llmserde", version = "=0.1.0", default-features = false }
+serde = { version = "1", features = ["derive"] }
